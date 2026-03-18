@@ -78,6 +78,11 @@ function App() {
     <main className="app" aria-label="Shuffle layout preview">
       <div className="stack">
         <div className="frameOuter" data-shuffling={isShuffling ? 'true' : 'false'}>
+          {isShuffling ? (
+            <span className="shuffleBadge" aria-hidden="true">
+              <img className="shuffleBadgeImg" src="/shufflling.svg" alt="" />
+            </span>
+          ) : null}
           <span className="cornerHandle tl" aria-hidden="true" />
           <span className="cornerHandle tr" aria-hidden="true" />
           <span className="cornerHandle bl" aria-hidden="true" />
